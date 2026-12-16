@@ -12,7 +12,7 @@
             registrarOperacao += registrador.LogToMemory;
 
 
-            string mensagemOperacao = ($"Pedido registrado com sucesso.");
+            string mensagemOperacao = ("Reserva registrada com sucesso.");
             registrarOperacao(mensagemOperacao);
 
             Console.WriteLine($"Total de registros na memória: {registrador.RegistrosMemoria.Count}");
