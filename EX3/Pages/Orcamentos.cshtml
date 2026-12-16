@@ -5,19 +5,18 @@
 }
 
 <h3>Orçamentos</h3>
-<p> Aqui você pode fazer seu orçamento.</p>
-
-<h2>Calcular Valor Total</h2>
+<p> Aqui você pode fazer o orçamento da sua viagem.</p>
 <form method="post">
     <div>
         <label asp-for="Duracao">Duração da Estadia (dias):</label>
-        <input asp-for="Duracao" type="number" min="1" />
+        <input asp-for="Duracao" type="number" min="1"  />
     </div>
-
+	<br />
     <div>
         <label asp-for="ValorDiaria">Valor da diária:</label>
-        <input asp-for="ValorDiaria" type="number" min="1" />
+        <input asp-for="ValorDiaria" type="number" min="0" step="10.00"/>
     </div>
+    <br />
         <button type="submit">Calcular</button>
 </form>
 
