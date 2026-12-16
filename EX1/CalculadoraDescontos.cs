@@ -1,7 +1,4 @@
-﻿
-
-
-namespace EX1
+﻿namespace EX1
 {
     public delegate decimal CalculateDelegate(decimal valor);
 
@@ -12,6 +9,11 @@ namespace EX1
             return valor * 0.9m;
         }
 
+        public static decimal Acrescer5PorCento(decimal valor)
+        {
+            return valor * 1.05m;
+
+        }
 
     }
 }
