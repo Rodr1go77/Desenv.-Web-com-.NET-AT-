@@ -1,7 +1,7 @@
-﻿using static EX3.Pages.ClienteModel;
-using static EX3.Pages.PacoteTuristicoModel;
+﻿using static EX4.Pages.ClienteModel;
+using static EX4.Pages.CreatePacoteTuristicoModel;
 
-namespace EX3
+namespace EX4
 {
     public class Reserva
     {

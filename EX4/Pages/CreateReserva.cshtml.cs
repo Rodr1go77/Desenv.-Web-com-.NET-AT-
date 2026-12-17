@@ -1,9 +1,11 @@
-using EX3;
+using EX4;
+using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;
+using System.ComponentModel.DataAnnotations;
 
-namespace EX3.Pages
+namespace EX4.Pages
 {
-    public class ReservaModel : PageModel
+    public class CreateReservaModel : PageModel
     {
 
         public void OnGet()
@@ -28,5 +30,7 @@ namespace EX3.Pages
 
             reserva.VerificarCapacidade(totalReservasNoPacote, capacidadeMaximaPacote);
         }
+
+
     }
 }

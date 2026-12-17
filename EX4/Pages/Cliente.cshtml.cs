@@ -1,8 +1,8 @@
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;
-using static EX3.Pages.ReservaModel;
+using static EX4.Pages.CreateReservaModel;
 
-namespace EX3.Pages
+namespace EX4.Pages
 {
     public class ClienteModel : PageModel
     {
