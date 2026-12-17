@@ -1,0 +1,36 @@
+﻿@page
+@model EX6.Pages.CreateClienteModel
+@{
+	ViewData["Title"] = "Cliente";
+}
+
+<h2>Cadastrar Cliente</h2>
+
+<form method="post">
+	<div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+	<div class="form-group">
+
+		<label asp-for="Cliente.Nome" class="control-label">Nome do cliente:</label>
+		<input asp-for="Cliente.Nome" class="form-control" />
+		<span asp-validation-for="Cliente.Nome" class="text-danger"></span>
+	</div>
+	<div class="form-group">
+		<label asp-for="Cliente.Email" class="control-label">E-mail principal</label>
+		<input asp-for="Cliente.Email" class="form-control" />
+		<span asp-validation-for="Cliente.Email" class="text-danger"></span>
+	</div>
+
+	<br />
+	<button type="submit" class="btn btn-primary">Cadastrar Cliente</button>
+</form>
+
+@if (!string.IsNullOrWhiteSpace(Model.MensagemSucesso))
+{
+	<div class="alert alert-success mt-3">
+		@Model.MensagemSucesso
+	</div>
+}
+@section Scripts {
+	<partial name="_ValidationScriptsPartial" />
+}

@@ -1,5 +1,4 @@
-﻿using static EX5.Pages.ClienteModel;
-using static EX5.Pages.CreatePacoteTuristicoModel;
+﻿using static EX5.Pages.CreatePacoteTuristicoModel;
 
 namespace EX5
 {
