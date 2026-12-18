@@ -1,0 +1,30 @@
+@page "{id:int}"
+@model EXE12.Pages.Clientes.DeleteModel
+@{
+    ViewData["Title"] = "Excluir Cliente";
+}
+
+<h1 class="h3 mb-3">Excluir Cliente</h1>
+
+<div class="alert alert-warning" style="max-width: 600px;">
+    Confirme se deseja remover este cliente do cadastro.
+</div>
+
+<div class="card shadow-sm" style="max-width: 600px;">
+    <div class="card-body">
+        <dl class="row mb-3">
+            <dt class="col-sm-3">Nome</dt>
+            <dd class="col-sm-9">@Model.Cliente.Nome</dd>
+
+            <dt class="col-sm-3">E-mail</dt>
+            <dd class="col-sm-9">@Model.Cliente.Email</dd>
+        </dl>
+
+        @* Confirma a exclusão via POST no OnPostAsync *@
+        <form method="post" class="d-flex gap-2">
+            <input type="hidden" asp-for="Cliente.Id" />
+            <button type="submit" class="btn btn-danger">Confirmar exclusão</button>
+            <a asp-page="./Index" class="btn btn-outline-secondary">Cancelar</a>
+        </form>
+    </div>
+</div>

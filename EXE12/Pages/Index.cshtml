@@ -1,0 +1,32 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Home page";
+}
+
+<div class="text-center mb-4">
+    <h1 class="display-4">Bem-vindo à Best Trip</h1>
+    <p>O melhor lugar para encontrar as melhores viagens</p>
+</div>
+
+@if (User.Identity?.IsAuthenticated == true)
+{
+    <div class="alert alert-success text-center">
+        Sessão iniciada como <strong>@User.Identity.Name</strong>.
+    </div>
+}
+else
+{
+    <form method="post" class="mx-auto" style="max-width: 360px;">
+        <div asp-validation-summary="ModelOnly" class="text-danger mb-2"></div>
+        <div class="mb-2">
+            <label asp-for="Usuario" class="form-label"></label>
+            <input asp-for="Usuario" class="form-control" />
+        </div>
+        <div class="mb-3">
+            <label asp-for="Senha" class="form-label"></label>
+            <input asp-for="Senha" type="password" class="form-control" />
+        </div>
+        <button type="submit" class="btn btn-primary w-100">Entrar</button>
+    </form>
+}
