@@ -1,0 +1,25 @@
+@page "{id:int}"
+@model EXE11.Pages.Clientes.DetailsModel
+@{
+    ViewData["Title"] = "Detalhes do Cliente";
+}
+
+<h1 class="h3 mb-3">Detalhes do Cliente</h1>
+
+<div class="card shadow-sm" style="max-width: 600px;">
+    <div class="card-body">
+        @* Exibe a ficha de leitura do cliente selecionado *@
+        <dl class="row mb-0">
+            <dt class="col-sm-3">Nome</dt>
+            <dd class="col-sm-9">@Model.Cliente.Nome</dd>
+
+            <dt class="col-sm-3">E-mail</dt>
+            <dd class="col-sm-9">@Model.Cliente.Email</dd>
+        </dl>
+    </div>
+</div>
+
+<div class="d-flex gap-2 mt-3">
+    <a asp-page="./Edit" asp-route-id="@Model.Cliente.Id" class="btn btn-primary">Editar</a>
+    <a asp-page="./Index" class="btn btn-outline-secondary">Voltar</a>
+</div>
