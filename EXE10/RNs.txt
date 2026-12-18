@@ -1,0 +1,18 @@
+﻿Regras de negócio relevantes:
+
+RN1
+Um pacote turístico pode incluir vários destinos.
+
+
+RN2
+Um cliente pode realizar várias reservas, mas não pode
+reservar o mesmo pacote mais de uma vez para a mesma data.
+
+RN3
+Cada pacote turístico tem um número máximo de participantes;
+ao atingir esse número, novas reservas são bloqueadas.
+
+
+RN4
+Apenas pacotes com data futura e vagas disponíveis podem ser
+reservados.

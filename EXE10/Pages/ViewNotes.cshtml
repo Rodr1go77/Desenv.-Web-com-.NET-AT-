@@ -1,0 +1,32 @@
+﻿@page
+@model EXE10.Pages.ViewNotesModel
+@{
+
+	ViewData["Title"] = "Notas";
+
+}
+
+<h3>Nova Nota</h3>
+
+<form method="post">
+    <textarea asp-for="Texto" class="form-control mb-2" rows="4"></textarea>
+    <button type="submit" class="btn btn-primary">Salvar</button>
+</form>
+
+<hr />
+
+<h3>Arquivos</h3>
+<ul>
+    @foreach (var nome in Model.Arquivos)
+    {
+        <li>
+            <a asp-page="/ViewNotes" asp-route-arquivo="@nome">@nome</a>
+        </li>
+    }
+</ul>
+
+@if (Model.ConteudoSelecionado is not null)
+{
+    <h3>Conteúdo</h3>
+    <pre>@Model.ConteudoSelecionado</pre>
+}
