@@ -1,0 +1,30 @@
+﻿@page
+@model EX7.Pages.CreatePacoteTuristicoModel
+@{
+	ViewData["Title"] = "Pacote Turístico";
+
+}
+
+<h3>Cadastrar pacote turístico</h3>
+
+<form method="post">	
+	<div asp-validation-summary="ModelOnly" class="text-danger"></div>
+	<div class="form-group">
+		<label asp-for="Nome">Nome do Pacote</label>
+		<input asp-for="Nome" class="form-control" />
+		<span asp-validation-for="Nome" class="text-danger"></span>
+	</div>
+
+	<br />
+	<button type="submit" class="btn btn-primary">Cadastrar Pacote</button>
+</form>
+
+@if (!string.IsNullOrWhiteSpace(Model.MensagemSucesso))
+{
+	<div class="alert alert-success mt-3">
+		@Model.MensagemSucesso
+	</div>
+}
+@section Scripts {
+	<partial name="_ValidationScriptsPartial" />
+}
